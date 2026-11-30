@@ -1,0 +1,31 @@
+body {
+    background-color: rgb(227, 125, 125);
+    display: grid;
+    place-items: center;
+}
+
+.container1 {
+    width: 800px;
+    justify-content: center;
+    display: block;
+}
+
+p {
+    font-size: 22px;
+}
+
+img {
+    width: 400px;
+    display: block;
+    margin: 0 auto;
+    border: 3px rgb(201, 36, 36) solid;
+}
+
+a:active, a:link, a:visited {
+    text-decoration: none;
+    color: rgb(201, 36, 36);
+}
+
+a:hover {
+     color: #930706;
+}
